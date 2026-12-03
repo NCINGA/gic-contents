@@ -5,14 +5,8 @@
 
 ---
 
-- සිංහල
-- தமிழ்
-- English
-
-#### Issue of Passports
-
 #### Ordinary Passports
-
+fkfrrvrrgr
 Passports Valid for All Countries
 
 What are the documents required to be submitted along with the completed application form ?
@@ -235,54 +229,3 @@ An individual who holds citizenship in both Sri Lanka and another country can ob
 - Passports lost after one year of issue - A fine of Rs. 15,000 in addition to the passport fee. (This fine is charged only if the relevant  validity period of the passport has not lapsed.)
 
 Special Notes – Originals of the above documents must be submitted along with photocopies.
-
-### QUICK LINKS
-
-- Citizenship
-- Passports
-- Visa Services
-- Border Management
-- Image Gallery
-
-### RELATED LINKS
-
-- President of Sri Lanka
-- Presidential Secretariat of Sri Lanka
-- Electronic Travel Authorization
-- Ministry of Public Security
-- Ministry of Foreign Affairs
-
-### JOIN US
-
-### CONTACT US
-
-- Dep. of Immigration and Emigration
-- "Suhurupaya", Sri Subhuthipura Road,
-- Battaramulla.
-- 1962 / +94 112 101 500
-- +94 011 2885 358
-- controller@Immigration.gov.lk
-
-81565125
-
----
-
-## Links (17 found)
-
-- [සිංහල](https://www.immigration.gov.lk/pages_s.php?id=8)
-- [தமிழ்](https://www.immigration.gov.lk/pages_t.php?id=8)
-- [English](https://www.immigration.gov.lk/pages_e.php?id=8)
-- [here](http://www.immigration.gov.lk/content/files/applications/passport_application.pdf)
-- [See Circular for the list of eligible persons](http://www.immigration.gov.lk/content/files/circulars/dpl_english.pdf)
-- [Ministry of Internal Affairs, Wayamba Development & Cultural Affairs Circular 01/2016](http://www.immigration.gov.lk/content/files/circulars/ol_sinhala.pdf)
-- [here](https://www.immigration.gov.lk/content/files/applications/passport_application.pdf)
-- [Citizenship](https://www.immigration.gov.lk/pages_e.php?id=3)
-- [Passports](https://www.immigration.gov.lk/pages_e.php?id=7)
-- [Visa Services](https://www.immigration.gov.lk/pages_e.php?id=14)
-- [Border Management](https://www.immigration.gov.lk/pages_e.php?id=13)
-- [Image Gallery](https://www.immigration.gov.lk/imageGal_e.php)
-- [President of Sri Lanka](http://www.president.gov.lk/)
-- [Presidential Secretariat of Sri Lanka](http://www.presidentsoffice.gov.lk/)
-- [Electronic Travel Authorization](https://www.eta.gov.lk/)
-- [Ministry of Public Security](http://www.pubsec.gov.lk/)
-- [Ministry of Foreign Affairs](http://www.mfa.gov.lk/)
