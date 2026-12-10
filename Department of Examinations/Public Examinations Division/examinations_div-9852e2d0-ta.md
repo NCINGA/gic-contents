@@ -2,6 +2,28 @@
 
 ## Page 1
 
+---
+title: [insert title]
+document_id: [insert document_id]
+document_type: guide
+version: 1.0
+category: [insert category]
+subcategory: [insert subcategory]
+status: draft
+department: [insert department name]
+division: [insert division name]
+authority: [insert authority]
+language: english
+available_translations: [english]
+published_date: 2023-01-01
+last_updated: 2023-01-01
+next_review: 2024-01-01
+applicable_laws: [insert applicable laws]
+geographic_scope: national
+contact_division: [insert contact division]
+contact_phone: +94 [insert phone number]
+contact_email: [insert email address]
+---
 Sample PDF
 This is a simple PDF ﬁle. Fun fun fun.
 Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Phasellus facilisis odio sed mi. 
