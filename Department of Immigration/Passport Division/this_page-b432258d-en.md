@@ -1,7 +1,7 @@
 ---
-Register vehicles and obtain driving licenses
+Register a vehicle or obtain a driving license
 This department provides essential services for vehicle registration, driving license issuance, and related motor traffic administration.
-These services are required to maintain legal vehicle ownership and driving privileges. Any citizen or resident of Sri Lanka who owns a vehicle or intends to drive may use these services. These services are necessary for all vehicle owners and drivers to ensure legal compliance and road safety. Any citizen or resident of Sri Lanka requiring vehicle-related documentation or licensing may utilize these services.
+This service allows citizens and residents of Sri Lanka to register a vehicle or apply for a driving license. You may need this service to ensure legal compliance, maintain vehicle ownership records, and obtain the necessary authorization to drive on public roads.
 document_id: [insert document_id]
 document_type: notice
 version: 1.0
@@ -43,7 +43,7 @@ contact_email: ad.ict@dmt.gov.lk
 ## Vehicle
 
 #### වාහන නව ලියාපදිංචි කිරීමේදී සහ අයිතිය පැවරීමේදී බදු ගෙවන්නන් හදුනාගැනීමේ අංකය (TIN)
-(බදු ගෙවන්නන් හදුනාගැනීමේ අංකය යනු ඔබේ බදු ගෙවීම් හඳුනා ගැනීමට භාවිතා කරන අංකයකි) ඇතුළත් කිරීම
+(බදු ගෙවන්නන් හදුනාගැනීමේ අංකය (TIN) යනු ඔබේ බදු ගෙවීම් හඳුනා ගැනීමට භාවිතා කරන අංකයකි. මෙය ලබාගැනීම සඳහා ඔබ දේශීය ආදායම් දෙපාර්තමේන්තුව වෙත යා යුතුය.) ඇතුළත් කිරීම
 
 28/01/2026
 
@@ -53,13 +53,13 @@ contact_email: ad.ict@dmt.gov.lk
 
 29/01/2025
 
-Read more about this announcement.
+වැඩිදුර තොරතුරු සඳහා මෙම නිවේදනය කියවන්න.
 
 #### Extension of the date of examine certificates and basic qualifications in the interview of Registration of  Driving Instructors and Assistant Driving Instructors of the Department of Motor Traffic
 
 16/10/2024
 
-Read More...
+වැඩිදුර තොරතුරු කියවන්න.
 
 #### මෝටර්  ට්‍රයිසිකල්වල (ත්‍රිරෝද රථවල) අමතර උපාංග සවි කිරිම හා අලංකාරණය
 
@@ -93,7 +93,7 @@ Read More...
 
 ### Photo Gallery
 
-[insert descriptive text for the link]
+ඡායාරූප ගැලරිය බලන්න
 
 ### View All Photos
 
@@ -109,7 +109,7 @@ Read More...
 - [Department of Government Printing](https://www.documents.gov.lk/en/home.php)
 
 # Department of Motor Traffic
-Review Date: [insert YYYY-MM-DD]
+Review Date: 2025-01-29
 
 FaLang translation system by Faboba
 
@@ -124,7 +124,7 @@ FaLang translation system by Faboba
 1. [Insert step 1]: Go to [insert location] to [insert action]. This will result in [insert outcome] and you will then need to [insert next step].
 2. [Insert step 2]: Go to [insert location] to [insert action]. This will result in [insert outcome] and you will then need to [insert next step].
 To complete your request, you will need to provide the following:
-- Required documents: Please provide a list of all necessary documents, including what they look like, where to obtain them, the processing time for each, and instructions on what to do if a document is missing.
+- අවශ්‍ය ලේඛන: ඔබ ඉදිරිපත් කළ යුතු ලේඛන ලැයිස්තුව පහත දැක්වේ. සෑම ලේඛනයක්ම ලබාගත හැකි ස්ථානය සහ ඒ සඳහා ගතවන කාලය මෙහි සඳහන් වේ. ලේඛනයක් නොමැති නම් කළ යුතු දේ පිළිබඳ උපදෙස් ද මෙහි ඇතුළත් වේ.
 - Deadlines: [insert specific deadlines for services or state 'None']
 - Costs: [insert specific cost details for each service or state if the service is free]
 - Location: No. 341, Alvitigala Mawatha, Colombo 05, Narahenpita, Sri Lanka.
@@ -144,8 +144,8 @@ Phone
 E-mail ad.ict@dmt.gov.lk
 ### Additional Help
 For further assistance, you may contact us via:
-- Phone: +94 112 033333 (Available [insert hours], supports [insert languages], cost: [insert cost], expected response time: [insert time])
-- Email: ad.ict@dmt.gov.lk (Available [insert hours], supports [insert languages], cost: free, expected response time: [insert time])
+- Phone: +94 112 033333 (Available: [insert hours], Languages supported: [insert languages], Cost of call: [insert cost], Expected response time: [insert time])
+- Email: ad.ict@dmt.gov.lk (Available: [insert hours], Languages supported: [insert languages], Cost: free, Expected response time: [insert time])
 
 #### Districts Officers -
 
