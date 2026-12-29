@@ -2,6 +2,7 @@
 
 **Source:** https://dmt.gov.lk/index.php?lang=en
 **Title:** Obtain services from the Department of Motor Traffic
+Review Date: [insert YYYY-MM-DD]
 
 ---
 title: Department of Motor Traffic
@@ -15,7 +16,7 @@ department: Department of Motor Traffic
 division: [insert division]
 authority: [insert authority]
 language: english
-available_translations: [english]
+available_translations: english
 published_date: [insert YYYY-MM-DD]
 last_updated: [insert YYYY-MM-DD]
 next_review: [insert YYYY-MM-DD]
@@ -34,7 +35,7 @@ Visit our Help Desk
 - Costs: [insert cost or state if free]
 - Location: [insert specific office address or location]
 
-Members of the public who require assistance with completing application forms, preparing the necessary documents or obtaining guidance on departmental services are encouraged to visit the Department’s official Help Desk.
+If you need help completing application forms, preparing documents, or getting guidance on our services, you can visit our official Help Desk.
 ### What People Need
 - [insert document name]: [insert description of what it looks like or where to obtain it], takes [insert time] to obtain. If you do not have this, [insert instructions].
 
@@ -45,6 +46,6 @@ Avoid unnecessary expenses and obtain accurate information and reliable assistan
 Don’t pay brokers to complete your documents. Come to us. We are here to help you!
 ### Additional Help
 For further assistance, please contact us:
-- Phone: [insert phone number] (Available [insert hours], [insert languages], [insert cost of call], [insert expected response time])
+- Phone: [insert phone number] (Available [insert hours] Sri Lanka Standard Time, [insert languages], [insert cost of call], [insert expected response time])
 
 Department of Motor Traffic
